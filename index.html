@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تسجيل الدخول</title>
+  <style>
+  body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f3f5;
+  justify-content: center;
+  align-items: center;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  direction: rtl;
+}
+
+h1 {
+  text-align: center;
+  color: #1877f2;
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.login-container {
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  width: 350px;
+}
+
+.login-box input {
+  width: calc(100% - 40px);
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.login-btn {
+  width: 100%;
+  background-color: #1877f2;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.login-btn:hover {
+  background-color: #166fe5;
+}
+
+.forgot-password {
+  display: block;
+  text-align: center;
+  margin-top: 10px;
+  color: #1877f2;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+hr {
+  margin: 20px 0;
+  border: 0;
+  height: 1px;
+  background: #ddd;
+}
+
+.register-btn {
+  width: 100%;
+  background-color: #42b72a;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.register-btn:hover {
+  background-color: #36a420;
+}
+</style>
+</head>
+<body>
+  <h1>facebook</h1>
+  <div class="login-container">
+    <form class="login-box" action="/login" method="POST">
+      <input type="text" name="username" placeholder="البريد الإلكتروني أو رقم الهاتف" required>
+      <input type="password" name="password" placeholder="كلمة السر" required>
+      <button type="submit" class="login-btn">تسجيل الدخول</button>
+      <a href="#" class="forgot-password">هل نسيت كلمة السر؟</a>
+      <hr>
+      <button type="button" class="register-btn">إنشاء حساب جديد</button>
+    </form>
+  </div>
+</body>
+</html>
+
+</body>
+</html>
